@@ -1,6 +1,6 @@
-# Muse WeChat iLink Skill
+# 把 Muse 接进微信
 
-把 **Muse 本人**接进微信的 skill，不是做一个同名、同模型、记忆不通的复制品机器人。
+**Muse 本人**的微信接入 skill，不是做一个同名、同模型、记忆不通的复制品机器人。
 
 基于腾讯官方 iLink 协议（`ilinkai.weixin.qq.com`），扫码授权后，Muse 就能在微信里实时收发消息：你在微信发一句，它秒回；它也能主动给你推送提醒。部署方式是 Muse hook 模式，每 5 秒一轮长轮询，不用另外养一个调大模型的 daemon 进程。
 
@@ -31,7 +31,7 @@ Muse 会按 `SKILL.md` 自己完成部署，你只需要在扫码那一步拿出
 Muse 原生 skill，放到 custom skills 目录即可：
 
 ```bash
-git clone https://github.com/<你的用户名>/muse-wechat-ilink-skill.git
+git clone https://github.com/samirlindskog538-web/muse-wechat-ilink-skill.git
 cp -r muse-wechat-ilink-skill ~/workspace/custom-skills/muse-wechat-ilink
 ```
 
@@ -90,3 +90,11 @@ muse-wechat-ilink-skill/
 ## License
 
 MIT
+
+---
+
+## English summary
+
+**Muse WeChat iLink Skill.** Connect Muse itself to WeChat over Tencent's official iLink protocol (`ilinkai.weixin.qq.com`), in Muse hook mode with 5-second long polling, QR-code login, a 10-minute owner-binding window, proactive pushes and a watchdog. This skill teaches your Muse agent to clone the upstream bridge ([wechat-ilink-muse-bridge](https://github.com/gfydfhcf/wechat-ilink-muse-bridge)), deploy it following its `AGENTS.md`, and apply production lessons verified in a real deployment on 2026-11-26 to 2026-11-28, including the cached `context_token` expiring after about 4.5 hours and refreshing when the owner sends any WeChat message.
+
+Quick start: tell your Muse "help me connect WeChat to you with the muse-wechat-ilink skill", scan the QR code when asked, then send the bot any WeChat message within 10 minutes to bind yourself as owner. The full deployment guide is `SKILL.md` (English, agent-facing); the Chinese sections above are the user-facing guide.
