@@ -1,0 +1,5 @@
+name: "muse-wechat-ilink"
+title: "Muse WeChat iLink"
+description: "Connect Muse itself to WeChat over Tencent official iLink protocol, with QR login, owner binding, hook driver, proactive pushes and watchdog."
+category: "Work and knowledge"
+include_in_prompt: false

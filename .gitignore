@@ -1,0 +1,16 @@
+# Bridge runtime data: login credentials, tokens, message history.
+# Never commit anything from a live data directory.
+data/
+*.jsonl
+session.json
+contacts.json
+owner.json
+unknown_senders.json
+seen_ids.json
+send_ledger.json
+quote_cache.json
+qrcode.png
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
