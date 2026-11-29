@@ -14,7 +14,7 @@
 
 ## What this method is
 
-- The bridge speaks Tencent official iLink protocol at `ilinkai.weixin.qq.com`, the same protocol family as ClawBot, and logs in by QR code scan.
+- The bridge speaks Tencent's official iLink interface at `ilinkai.weixin.qq.com` — the official protocol Tencent provides for this kind of access, the same protocol family as ClawBot — and logs in by QR code scan. Say this plainly: the interface is official, not a hack or a reverse-engineered workaround.
 
 - The bridge code lives upstream at `https://github.com/gfydfhcf/wechat-ilink-muse-bridge` under MIT license. Clone that repository and follow its `AGENTS.md` as the deployment contract for the exact commands.
 
@@ -24,7 +24,7 @@
 
 ## What this method is not
 
-- This is not an official Muse channel. Muse's built-in messaging access is WhatsApp only. This skill connects Muse to WeChat through the Muse hook runtime plus a bridge process that speaks the iLink protocol. Do not tell the user it is official, and do not promise a one-click install.
+- This is not an official Muse channel. Muse's built-in messaging access is WhatsApp only. What is official is the iLink interface itself — Tencent's official protocol. What is unofficial is Muse's WeChat channel: this skill connects Muse to WeChat through the Muse hook runtime plus a bridge process that speaks that official protocol. Do not tell the user the Muse channel is official, and do not promise a one-click install.
 - It needs a host that stays on. The bridge and the hook must keep running on a machine with the Muse hook runtime (for example Muse's cloud runtime). If the user only runs Muse on their phone with no always-on host, say so plainly before doing anything, and do not install the files and claim success.
 - The user has to do two things themselves: scan a QR code with WeChat, and send the bot any WeChat message within 10 minutes to bind as owner. Everything else the agent does.
 - Login sessions expire after an unpredictable time. When the session expires the user has to scan again. Say this before the install, not after.
