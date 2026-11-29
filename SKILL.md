@@ -45,7 +45,7 @@
 
 ## Log in by QR code
 
-- Run `python3 ilink.py qrcode`. It prints two lines: `QR_IMAGE:<path>` (the image file, under the data directory) and `QR_CODE:<id>`. Show the user the image file itself — attach or display it — do not just paste the path. Tell them to scan it within 1 to 2 minutes, because the code expires that fast.
+- Run `python3 ilink.py qrcode`. It always prints `QR_CODE:<id>`, plus either `QR_IMAGE:<path>` (the image file, saved under the data directory, when the server returns the code as an image) or `QR_URL:<url>` (a link to the code image, when the server returns a URL instead). Show the user the code itself — attach or display the image file, or share the URL / render it as a QR image — do not just paste the path. Tell them to scan it within 1 to 2 minutes, because the code expires that fast.
 
 - Wait for the user to scan and confirm in WeChat, then run `python3 ilink.py login <qrcode-id>` with the id from the `QR_CODE:` line.
 
