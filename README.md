@@ -1,6 +1,10 @@
 # 把 Muse 接进微信
 
+[![GitHub stars](https://img.shields.io/github/stars/samirlindskog538-web/muse-wechat-ilink-skill)](https://github.com/samirlindskog538-web/muse-wechat-ilink-skill)
+
 **Muse 本人**的微信接入 skill，不是做一个同名、同模型、记忆不通的复制品机器人。
+
+如果它帮到你，点个 Star ⭐，让更多人找到它。
 
 基于腾讯官方 iLink 协议（`ilinkai.weixin.qq.com`），扫码授权后，Muse 就能在微信里实时收发消息：你在微信发一句，它秒回；它也能主动给你推送提醒。部署方式是 Muse hook 模式，每 5 秒一轮长轮询，不用另外养一个调大模型的 daemon 进程。
 
