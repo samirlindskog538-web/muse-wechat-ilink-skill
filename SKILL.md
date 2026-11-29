@@ -22,6 +22,13 @@
 
 - The bot only receives messages sent to the bot. It cannot read the user main account chats, contacts or Moments, and the protocol has no such endpoints. Do not promise otherwise.
 
+## What this method is not
+
+- This is not an official Muse channel. Muse's built-in messaging access is WhatsApp only. This skill connects Muse to WeChat through the Muse hook runtime plus a bridge process that speaks the iLink protocol. Do not tell the user it is official, and do not promise a one-click install.
+- It needs a host that stays on. The bridge and the hook must keep running on a machine with the Muse hook runtime (for example Muse's cloud runtime). If the user only runs Muse on their phone with no always-on host, say so plainly before doing anything, and do not install the files and claim success.
+- The user has to do two things themselves: scan a QR code with WeChat, and send the bot any WeChat message within 10 minutes to bind as owner. Everything else the agent does.
+- Login sessions expire after an unpredictable time. When the session expires the user has to scan again. Say this before the install, not after.
+
 ## Check the prerequisites
 
 - Confirm the user has a WeChat account they can scan a QR code with.
